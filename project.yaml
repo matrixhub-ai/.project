@@ -1,0 +1,65 @@
+# .project metadata for MatrixHub
+# Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
+
+schema_version: "1.0.0"
+slug: "matrixhub"
+name: "MatrixHub"
+description: "MatrixHub is an open-source, self-hosted, Hugging Face-compatible AI model registry and distribution layer for enterprise inference. It accelerates vLLM and SGLang on Kubernetes with pull-once-serve-all caching, air-gapped delivery, RBAC and multi-tenancy, and cross-region replication."
+type: "project"
+project_lead: "yitingdc"
+slack_channels:
+  - name: "#matrixhub"
+    workspace: "cncf"
+    link: "https://cloud-native.slack.com/archives/C0A8UKWR8HG"
+    primary: true
+
+maturity_log:
+  - phase: "sandbox"
+    date: "2026-09-28T00:00:00Z"
+    issue: "https://github.com/cncf/sandbox/issues/510"
+
+repositories:
+  - url: "https://github.com/matrixhub-ai/matrixhub"
+    primary: true
+  - url: "https://github.com/matrixhub-ai/hfd"
+
+website: "https://matrixhub.ai"
+
+artwork: "https://raw.githubusercontent.com/cncf/landscape/master/hosted_logos/matrixhub.svg"
+
+adopters:
+  path: "https://github.com/matrixhub-ai/matrixhub/blob/main/ADOPTERS.md"
+
+
+security:
+  policy:
+    path: "https://github.com/matrixhub-ai/matrixhub/blob/main/SECURITY.md"
+  contact:
+    advisory_url: "https://github.com/matrixhub-ai/matrixhub/security/advisories/new"
+
+governance:
+  contributing:
+    path: "https://github.com/matrixhub-ai/matrixhub/blob/main/CONTRIBUTING.md"
+  governance_doc:
+    path: "https://github.com/matrixhub-ai/matrixhub/blob/main/GOVERNANCE.md"
+  roles_and_teams:
+    path: "https://github.com/matrixhub-ai/matrixhub/blob/main/MAINTAINERS.md"
+  code_of_conduct:
+    path: "https://github.com/matrixhub-ai/matrixhub/blob/main/CODE_OF_CONDUCT.md"
+
+legal:
+  license:
+    path: "https://github.com/matrixhub-ai/matrixhub/blob/main/LICENSE"
+  identity_type:
+    has_dco: true
+    has_cla: false
+    dco_url:
+      path: "https://developercertificate.org/"
+
+documentation:
+  readme:
+    path: "https://github.com/matrixhub-ai/matrixhub/blob/main/README.md"
+
+landscape:
+  category: "AI Native Infra"
+  subcategory: "Model Asset and Registry"

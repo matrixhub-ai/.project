@@ -1,0 +1,21 @@
+# Maintainer roster for MatrixHub
+# Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
+
+# Maintainers: This file lists GitHub handles and teams only. Link your GitHub handle to your LFID and keep your name, primary email, and current affiliation accurate at https://openprofile.dev. Keep current affiliations visible in your project's public maintainer or governance documentation too; updating one record does not update the others.
+maintainers:
+  - project_id: "matrixhub"
+    org: "matrixhub-ai"
+    teams:
+      - name: "matrixhub-maintainers"
+        members:
+          - wzshiming
+          - samzong
+          - yitingdc
+          - lsq645599166
+          - yankay
+          - setsunakute
+          - scydas
+          - Phil-OSophy-42
+          - CoderTH
+          - lemontrees123
+          - shijinye
